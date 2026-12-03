@@ -1,0 +1,16 @@
+/* Invert the whole page, then invert media back so photos and videos keep their colors. */
+html {
+  filter: invert(1) hue-rotate(180deg) !important;
+  background: #fff !important;
+}
+
+img,
+picture,
+video,
+canvas,
+svg image,
+embed,
+object,
+[style*="background-image"] {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
